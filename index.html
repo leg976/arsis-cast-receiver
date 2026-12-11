@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>ArsisRadio</title>
+  <link rel="stylesheet" href="receiver.css">
+  <script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
+</head>
+<body>
+  <!-- The stream plays in this element; the Cast framework drives it (see receiver.js). -->
+  <audio id="player"></audio>
+
+  <div id="backdrop"></div>
+
+  <main id="screen" class="idle">
+    <img id="cover" alt="">
+    <section id="details">
+      <header id="station">
+        <img id="station-logo" alt="">
+        <span id="station-name">ArsisRadio</span>
+      </header>
+      <p id="song"></p>
+      <p id="year"></p>
+      <p id="status"></p>
+    </section>
+  </main>
+
+  <script src="receiver.js"></script>
+</body>
+</html>
